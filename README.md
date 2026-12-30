@@ -1,3 +1,5 @@
-IyDmnJvovrAtQ3Jvd27kuovkuJrpg6jlt6XkvZzlj7AKCumdmeaAgeWKoOWv
-humhte+8jOiuv+mXrumcgOWvhueggeOAggoKLSDkuLvpobXvvJpodHRwczov
-LzE1NzUwNzY3MTczLmdpdGh1Yi5pby9jcm93bi13b3JrYmVuY2gvCg==
+# 望辰-Crown事业部工作台
+
+本仓库为工作台静态托管页，加密存储。
+
+- 主页：https://15750767173.github.io/crown-workbench/
